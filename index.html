@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>RyxSecurity • Protecting Your Future</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<style>
+  body {
+    font-family: "Segoe UI", Roboto, sans-serif;
+    background-color: #0d1117;
+    color: #e6edf3;
+  }
+  .navbar {
+    background-color: #161b22 !important;
+  }
+  .navbar-brand {
+    font-weight: bold;
+    color: #58a6ff !important;
+  }
+  .nav-link {
+    color: #e6edf3 !important;
+  }
+  .nav-link:hover {
+    color: #58a6ff !important;
+  }
+  .hero {
+    position: relative;
+    padding: 100px 0;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero canvas {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 1;
+  }
+  .hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #58a6ff;
+  }
+  .hero p {
+    font-size: 1.25rem;
+    color: #9ba3b0;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  .section-title {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #58a6ff;
+  }
+  .section-subtitle {
+    color: #9ba3b0;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+  }
+  .feature-icon {
+    font-size: 2.5rem;
+    color: #58a6ff;
+    margin-bottom: 1rem;
+  }
+  .about, .founder {
+    background-color: #161b22;
+    padding: 60px 0;
+  }
+  .founder img {
+    border-radius: 50%;
+    max-width: 150px;
+    border: 3px solid #58a6ff;
+    margin-bottom: 1rem;
+  }
+  .form-control {
+    background-color: #0d1117;
+    color: #e6edf3;
+    border: 1px solid #30363d;
+  }
+  .form-control:focus {
+    border-color: #58a6ff;
+    box-shadow: none;
+  }
+  footer {
+    background-color: #0d1117;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+    color: #9ba3b0;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#">RYXSECURITY</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#founder">Founder</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero with Moving Background -->
+<section class="hero">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-content">
+    <h1>Security You Can Trust</h1>
+    <p>We protect your digital and physical assets with cutting-edge solutions and unmatched expertise.</p>
+    <a href="#services" class="btn btn-primary btn-lg mt-4">Explore Our Services</a>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-5 text-center">
+  <div class="container">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-subtitle">Comprehensive protection for every aspect of your business and personal life.</p>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="feature-icon"><i class="bi bi-shield-lock"></i></div>
+        <h5>Cybersecurity</h5>
+        <p>24/7 defense against cyber threats using AI-powered monitoring and real-time alerts.</p>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-icon"><i class="bi bi-camera-video"></i></div>
+        <h5>Surveillance Systems</h5>
+        <p>Advanced CCTV and smart monitoring for your home or workplace.</p>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-icon"><i class="bi bi-file-earmark-text"></i></div>
+        <h5>Risk Assessments</h5>
+        <p>Comprehensive audits to identify vulnerabilities and strengthen your defenses.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="about text-center">
+  <div class="container">
+    <h2 class="section-title">About RyxSecurity</h2>
+    <p class="section-subtitle">
+      Founded in 2020, RyxSecurity has been at the forefront of innovation in security technology.  
+      We believe that everyone deserves peace of mind, and we work tirelessly to make it a reality for our clients.
+    </p>
+  </div>
+</section>
+
+<!-- Founder -->
+<section id="founder" class="founder text-center">
+  <div class="container">
+    <img src="founder.jpg" alt="Founder Photo">
+    <h2 class="section-title">Meet the Founders</h2>
+    <p class="section-subtitle">
+      Hi, I'm Ryan, the founder of RyxSecurity.  
+      With years of experience in cybersecurity and surveillance,  
+      my mission is to protect what matters most to you.  
+      Every solution we provide is built on trust, innovation, and commitment.
+    </p>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5 text-center">
+  <div class="container">
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-subtitle">Have a question or need a custom solution? Let’s talk.</p>
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email" required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+          </div>
+          <button class="btn btn-primary px-4">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    &copy; 2025 RyxSecurity. All rights reserved.
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Particle Animation
+  const canvas = document.getElementById("heroCanvas");
+  const ctx = canvas.getContext("2d");
+  let particles = [];
+  
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = document.querySelector(".hero").offsetHeight;
+  }
+  
+  window.addEventListener("resize", resizeCanvas);
+  resizeCanvas();
+  
+  function createParticles() {
+    particles = [];
+    for (let i = 0; i < 60; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        dx: (Math.random() - 0.5) * 0.5,
+        dy: (Math.random() - 0.5) * 0.5,
+        radius: Math.random() * 2 + 1
+      });
+    }
+  }
+  
+  function drawParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach(p => {
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+      ctx.fillStyle = "#58a6ff";
+      ctx.fill();
+      
+      // Move particle
+      p.x += p.dx;
+      p.y += p.dy;
+      
+      // Bounce on edges
+      if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+      if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+    });
+    requestAnimationFrame(drawParticles);
+  }
+  
+  createParticles();
+  drawParticles();
+</script>
+</body>
+</html>
